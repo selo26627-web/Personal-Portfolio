@@ -1,7 +1,20 @@
-# Portfolio
-“Portfolio of C++ projects demonstrating basic programming, problem solving, and algorithm skills.”
-# HelloGitHub
-A simple C++ project that prints a greeting message to the user.
-This project is for learning GitHub and basic C++ programming.
-# Avg Grades
-A simple C++ program that calculates the average of student grades.
+"}
+# Salma Sayed Portfolio
+
+Hi! I'm Salma, a Computer Science student interested in AI, software development, and building impactful tech projects.
+
+## Skills
+- Python
+- C++
+- JavaScript
+- Problem Solving
+
+## Certifications
+- ALX AI Career Essentials
+
+## Projects
+- Personal Portfolio Website
+
+## Contact
+- LinkedIn
+- GitH

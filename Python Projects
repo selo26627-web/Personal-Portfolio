@@ -1,1 +1,9 @@
-
+score = 0
+print("What is capital of Egypt?")
+name = input()
+if name == "Cairo":
+    print("Correct Answer")
+    score += 1
+else:
+    print("Wrong Answer")
+print("Your score is: ",score)
